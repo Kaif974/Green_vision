@@ -1,0 +1,104 @@
+############################
+# Python
+############################
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+############################
+# Virtual Environment
+############################
+venv/
+.env/
+.venv/
+env/
+ENV/
+conda-meta/
+
+############################
+# Packaging / build
+############################
+build/
+dist/
+downloads/
+eggs/
+.eggs/
+*.egg-info/
+pip-wheel-metadata/
+MANIFEST
+
+############################
+# Editable install
+############################
+*.egg
+.installed.cfg
+
+############################
+# Logs
+############################
+*.log
+pip-log.txt
+pip-delete-this-directory.txt
+
+############################
+# Unit test / coverage
+############################
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+.pytest_cache/
+.hypothesis/
+
+############################
+# Jupyter
+############################
+.ipynb_checkpoints/
+
+############################
+# IDE
+############################
+.vscode/
+.idea/
+
+############################
+# Mac / Windows
+############################
+.DS_Store
+Thumbs.db
+
+############################
+# Env variables
+############################
+.env
+.env.*
+
+############################
+# ML project (IMPORTANT)
+############################
+artifacts/
+models/
+mlruns/
+data/
+
+############################
+# Large files
+############################
+*.pkl
+*.joblib
+*.h5
+
+############################
+# Streamlit
+############################
+.streamlit/
+
+############################
+# Pyenv
+############################
+.python-version
